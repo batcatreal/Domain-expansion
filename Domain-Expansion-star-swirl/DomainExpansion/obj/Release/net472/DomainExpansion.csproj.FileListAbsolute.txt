@@ -1,0 +1,9 @@
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\bin\Release\net472\DomainExpansion.dll
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\bin\Release\net472\DomainExpansion.pdb
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.csproj.AssemblyReference.cache
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.GeneratedMSBuildEditorConfig.editorconfig
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.AssemblyInfoInputs.cache
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.AssemblyInfo.cs
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.csproj.CoreCompileInputs.cache
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.dll
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\obj\Release\net472\DomainExpansion.pdb

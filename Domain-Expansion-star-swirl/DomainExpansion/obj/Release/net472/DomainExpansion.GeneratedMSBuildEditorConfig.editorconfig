@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = DomainExpansion
+build_property.ProjectDir = D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

@@ -1,0 +1,18 @@
+Build started: Sat 12/19/2026 15:08:17.96 
+Project: "D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\DomainExpansion.csproj" 
+Game: "C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag" 
+ 
+  Determining projects to restore...
+  Restored D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\DomainExpansion.csproj (in 308 ms).
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\Plugin.cs(266,49): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.' [D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\DomainExpansion.csproj]
+  DomainExpansion -> D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\bin\Release\net472\DomainExpansion.dll
+
+Build succeeded.
+
+D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\Plugin.cs(266,49): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.' [D:\downloads\DomainExpansion_v1.1.5\DomainExpansion\DomainExpansion.csproj]
+    1 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.39
+
+Workload updates are available. Run `dotnet workload list` for more information.
